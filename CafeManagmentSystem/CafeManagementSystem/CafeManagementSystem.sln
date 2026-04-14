@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.7.34221.43
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CafeManagementSystem", "CafeManagementSystem\CafeManagementSystem.csproj", "{D590E033-63D1-4A18-AD64-C87AF2177D63}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D590E033-63D1-4A18-AD64-C87AF2177D63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D590E033-63D1-4A18-AD64-C87AF2177D63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D590E033-63D1-4A18-AD64-C87AF2177D63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D590E033-63D1-4A18-AD64-C87AF2177D63}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F6258FD-EF7A-406A-A1BE-5B4631174CEC}
+	EndGlobalSection
+EndGlobal
